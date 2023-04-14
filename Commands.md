@@ -7,7 +7,7 @@ This prints all the commands that JSPOS has, optionally prints the help message 
 This pushes [anything] into the terminal (effectively 'printing' it)  
 you can add colored text by using the following format:  
 [normal text]\`[css color]\`[colored text]\`[normal text]  
-for example, try using this command: **say \`crimson\`the color crimson\` is pretty cool, \`#FF0000\`but red is cooler\`!**
+for example, try using this command: **say the color \`crimson\`crimson\` is pretty cool, \`#FF0000\`but red is cooler\`!**
 
 ### clear
 `clear`  
@@ -46,13 +46,17 @@ Deletes the specified file or directory. 'yes|no' specifies if the command shoul
 opens up your JSPOS file editor. This defaults to JSPOS_TXT, a .txt editor (it just assumes the file is .txt).  
 see the page on Custom Editors to learn how to make your own JSPOS file editor!
 
-### importEditor (TODO)
+### importEditor
 `importEditor`  
-on the to do list
+opens a file picker for you to chose the wanted editor to import (.txt or .js formats only).
 
-### changeEditor (TODO)
-`changeEditor *[editor name]`  
-on the to do list
+### changeEditor
+`changeEditor ?*[editor name]`  
+If [editor name] is specified, it will switch your current file editor to that editor, but only if it exists within the 'installed' editors (you can check what editors you have with the `sysInfo` command). If [editor name] isn't specified, it switches your current file editor to the system default (which is JSPOS_TXT)
+
+### sysInfo
+`sysInfo`
+displays what version of JSPOS your running and what file editors you have available to your system.
 
 ## Debug commands (disabled by default)
 ### verbalize
